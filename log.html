@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research-Log – Eliane Rüttener</title>
+  <meta name="description" content="Laufendes Research-Log zur Themenfindung der Masterarbeit: Selfie-Distortion, Nails as Interface und AI-Hairstyle.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&family=Unbounded:wght@600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <filter id="distort-filter">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012 0.03" numOctaves="2" seed="3"/>
+      <feDisplacementMap in="SourceGraphic" scale="18" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </svg>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html" aria-label="Startseite Research Journal">
+        <span class="logo-star" aria-hidden="true">✦</span>
+        <span>Body×Beauty×Tech<span class="logo-text-long"> · Journal</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menü ✦</button>
+      <nav class="nav" id="nav" aria-label="Hauptnavigation">
+        <a href="index.html">Start</a>
+        <a href="log.html" aria-current="page">Research-Log</a>
+        <span class="soon" title="Kommt bald">Über mich</span>
+        <span class="soon" title="Kommt bald">Kontakt</span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="mono" style="margin-bottom:12px">Logbuch von Eliane Rüttener · laufend aktualisiert</p>
+        <h1>Research<br><span class="glitch" data-text="—Log" data-glitch>—Log</span></h1>
+        <p class="hero-lead" style="max-width:36em">
+          Was ich lese, frage, verwerfe und entscheide. Jeder Eintrag hat einen Datumsstempel
+          und eine Farbe für die Themenrichtung, zu der er gehört.
+        </p>
+        <p class="hand" aria-hidden="true">Umwege sind<br>auch Daten ✏️</p>
+      </div>
+    </section>
+
+    <section class="section section--checker" style="padding-top:50px">
+      <div class="wrap">
+        <div class="filters" role="group" aria-label="Einträge filtern">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">Alle</button>
+          <button class="chip" type="button" data-filter="selfie" aria-pressed="false">● Selfie-Distortion</button>
+          <button class="chip" type="button" data-filter="nails" aria-pressed="false">● Nails as Interface</button>
+          <button class="chip" type="button" data-filter="hair" aria-pressed="false">● AI-Hairstyle</button>
+          <button class="chip" type="button" data-filter="meta" aria-pressed="false">● Prozess</button>
+        </div>
+
+        <!--
+          NEUEN EINTRAG HINZUFÜGEN:
+          Einfach einen <article class="log-entry"> kopieren und oben einfügen.
+          data-topic = selfie | nails | hair | meta
+          Für geplante Einträge zusätzlich die Klasse "is-planned" setzen.
+        -->
+        <div class="log-list" id="log-list">
+
+          <article class="log-entry reveal" data-topic="meta">
+            <span class="tape tape--tl" aria-hidden="true"></span>
+            <div class="log-stamp"><time datetime="2026-10-22">22.10.2026</time><span>#000 · Prozess</span></div>
+            <h3>Journal statt «Coming Soon»</h3>
+            <p>Mein finales Thema steht noch nicht fest. Statt mit der Website zu warten, dokumentiere ich die Themenfindung hier von Anfang an. Sobald das Thema steht, wird daraus die Präsentationsseite der Masterarbeit.</p>
+            <p class="hand">Seite ist live ✦</p>
+          </article>
+
+          <article class="log-entry reveal" data-topic="meta">
+            <span class="tape tape--tr" aria-hidden="true"></span>
+            <div class="log-stamp"><time datetime="2026-10-22">22.10.2026</time><span>#001 · Prozess</span></div>
+            <h3>Shortlist: drei Richtungen</h3>
+            <p>Drei Themenrichtungen sind in Abklärung: Selfie-Distortion, Nails as Interface und AI-Hairstyle. Der gemeinsame Nenner ist die Verbindung von Körper, Schönheit und Technologie.</p>
+            <p class="hand">welche gewinnt? 👀</p>
+          </article>
+
+          <article class="log-entry reveal" data-topic="selfie">
+            <span class="tape tape--top" aria-hidden="true"></span>
+            <div class="log-stamp"><time datetime="2026-10-22">22.10.2026</time><span>#002 · Selfie</span></div>
+            <h3>Richtung 01: Selfie-Distortion</h3>
+            <p>Wie verzerren Filter und Kameras die Wahrnehmung des eigenen Körpers? Nächster Schritt: Forschungsstand sichten und die Leitfrage schärfen.</p>
+            <p class="hand">in Abklärung ✏️</p>
+          </article>
+
+          <article class="log-entry reveal" data-topic="nails">
+            <span class="tape tape--tl" aria-hidden="true"></span>
+            <div class="log-stamp"><time datetime="2026-10-22">22.10.2026</time><span>#003 · Nails</span></div>
+            <h3>Richtung 02: Nails as Interface</h3>
+            <p>Nägel als Schnittstelle zwischen Körper und Technologie. Nächster Schritt: Forschungsstand sichten und die Leitfrage schärfen.</p>
+            <p class="hand">in Abklärung ✏️</p>
+          </article>
+
+          <article class="log-entry reveal" data-topic="hair">
+            <span class="tape tape--tr" aria-hidden="true"></span>
+            <div class="log-stamp"><time datetime="2026-10-22">22.10.2026</time><span>#004 · Hair</span></div>
+            <h3>Richtung 03: AI-Hairstyle</h3>
+            <p>KI-generierte Haarstyling-Trends. Nächster Schritt: Forschungsstand sichten und die Leitfrage schärfen.</p>
+            <p class="hand">in Abklärung ✏️</p>
+          </article>
+
+          <article class="log-entry is-planned reveal" data-topic="meta">
+            <div class="log-stamp"><time datetime="2026-10-30">30.10.2026</time><span>geplant</span></div>
+            <h3>Deadline: Themenvorschlag</h3>
+            <p>Abgabe des Themenvorschlags. Hier wird stehen, welche Richtung es geworden ist und warum.</p>
+            <p class="hand" data-countdown-target="2026-10-30"></p>
+          </article>
+
+          <article class="log-entry is-planned reveal" data-topic="meta">
+            <div class="log-stamp"><time datetime="2026-12-18">18.12.2026</time><span>geplant</span></div>
+            <h3>Deadline: finales Proposal</h3>
+            <p>Abgabe des finalen Proposals. Danach wird diese Seite zur Präsentationsseite der Masterarbeit.</p>
+            <p class="hand" data-countdown-target="2026-12-18"></p>
+          </article>
+
+        </div>
+        <p class="log-empty" id="log-empty" hidden>Noch keine Einträge in dieser Kategorie ✏️</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="big">Oberfläche ist<br>auch Inhalt.</p>
+      <div class="footer-row">
+        <span>Eliane Rüttener · Research Journal · Masterarbeit DCCMP · FHGR × Universität Fribourg</span>
+        <a href="index.html">← zurück zum Start</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="fx-panel" role="group" aria-label="Extras">
+    <button class="fx-btn" type="button" data-fx="music" aria-pressed="false" title="Y2K-Chill-Musik ein/aus">♫ <span>Musik</span></button>
+    <button class="fx-btn fx-pointer" type="button" data-fx="glitter" aria-pressed="false" title="Glitzer-Spur hinter der Maus">✧ <span>Glitzer</span></button>
+    <button class="fx-btn" type="button" data-fx="click" aria-pressed="true" title="Klick-Sound ein/aus">♪ <span>Klick</span></button>
+    <button class="fx-btn fx-pointer" type="button" data-fx="cursor" title="Form der Maus wählen">➜ <span>Maus: Normal</span></button>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
