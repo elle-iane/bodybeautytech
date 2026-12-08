@@ -1,12 +1,10 @@
-# Body × Beauty × Tech – Research Journal
+# Life imitates Art – Research Journal
 
 Research Journal for my Master's thesis in the Joint Master **Digital Communication and Creative Media Production** (FHGR × Universität Fribourg).
 
-The site documents the topic-finding process from the start. All three directions connect body, beauty and technology:
+**Thesis:** *Life imitates Art: An AR Mirror for Hairstyle Consultations*: AI-generated hairstyle images at the hairdresser, with a camera-based AR mirror that realistically projects existing hairstyles and is built into the consultation. Theoretical focus: Jean Baudrillard and Walter Benjamin.
 
-- **Selfie-Distortion**: how filters and cameras distort body perception
-- **Nails as Interface**: nails as an interface between body and technology
-- **AI-Hairstyle**: AI-generated hairstyling trends
+The site documents the process from the start. It began with three directions connecting body, beauty and technology (Selfie-Distortion, Nails as Interface, AI-Hairstyle); AI-Hairstyle was chosen on 20 November 2026.
 
 **Live:** https://bodybeautytech.host.kuble.ai/
 
@@ -27,7 +25,7 @@ Fonts (Google Fonts): **Unbounded** (headlines), **Inter** (body text), **Space 
 ## Structure
 
 ```
-index.html          Start page (hero, the three topics, timeline)
+index.html          Start page (thesis, project, origin, timeline)
 log.html            Research log with filterable entries
 assets/styles.css   All styles
 assets/app.js       Interactions (glitch, countdown, filter, extras)
